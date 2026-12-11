@@ -1,0 +1,165 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  display: block;
+  background-color: #141414;
+}
+
+/* build your layout */
+.govern1 {
+  display: flex;
+  height: 20%;
+  width: 100%;
+  text-align: center;
+}
+.govern2 {
+  display: flex;
+  height: 80%;
+  width: 100%;
+  text-align: center;
+}
+.govern3 {
+  display: flex;
+  height: 50%;
+  width: 100%;
+  text-align: center;
+}
+.govern4 {
+  display: flex;
+  height: 50%;
+  width: 100%;
+  text-align: center;
+}
+.columnincolumn {
+  height: 100%;
+  width: 50%;
+}
+.columnshort {
+  height: 100%;
+  width: 45%;
+}
+.column {
+  height: 100%;
+  width: 55%;
+}
+.column2 {
+  height: 100%;
+  width: 75%;
+}
+.column3 {
+  height: 100%;
+  width: 25%;
+}
+.column4 {
+  height: 25%;
+  width: 100%;
+}
+.column5 {
+  height: 75%;
+  width: 100%;
+}
+.column6 {
+  display: block;
+  height: 50%;
+  width: 100%;
+}
+@media only screen and (max-width: 600px) {
+  .govern2 {
+    display: block;
+  }
+  .columnshort {
+    height: 55%;
+    width: 100%;
+  }
+  .column {
+    height: 45%;
+    width: 100%;
+  }
+  .column4 {
+    height: 50%;
+    width: 100%;
+  }
+  .column5 {
+    height: 50%;
+    width: 100%;
+  }
+}
+
+/* control your content */
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+/* colors */
+.white {
+  background-color: #ffffff;
+}
+.orange {
+  background-color: #f3a903;
+}
+.blue {
+  background-color: #2955dc;
+}
+.black {
+  background-color: #000000;
+}
+.white_2 {
+  background-color: #f6f5f5;
+}
+.red {
+  background-color: #4a0006;
+}
+.green {
+  background-color: #06402b;
+}
+.pink {
+  background-color: pink;
+}
+.purple {
+  background-color: purple;
+}
+.magenta {
+  background-color: magenta;
+}
+
+.gone {
+  display: none;
+}
+.invisible {
+  visibility: hidden;
+}
+h1 {
+  font-size: 15px;
+  font-family: "Trebuchet MS", sans-serif;
+  text-align: center;
+}
+h2 {
+  font-size: 60px;
+  font-family: "Trebuchet MS", sans-serif;
+  text-align: center;
+}
+.clickable1:hover {
+  cursor: pointer;
+  transform: scale(1.03) skewX(-1deg);
+  outline: 2px solid #c0c2c4;
+}
+.clickable2:hover {
+  cursor: pointer;
+  transform: scale(1.03) skewX(-1deg);
+  outline: 2px solid #000000;
+}
+.no-color {
+  background-color: transparent;
+}
+
+/* want to make something happen when you hover?
+img:hover {
+  cursor: pointer;
+}
+*/
