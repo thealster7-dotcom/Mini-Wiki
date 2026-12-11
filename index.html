@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="images/Wikimini.jpg" rel="icon" type="image/x-icon" />
+    <title>Adrian's Mini Wiki</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="govern1" id="title">
+      <div class="column3 blue center-content" id="selector">
+        <div class="columnincolumn black">
+          <div class="column6 black clickable1" onclick="changerest2()">
+            <h1>The First Opium War</h1>
+          </div>
+          <div class="column6 black clickable1" onclick="changerest1()">
+            <h1>Italian Unification</h1>
+          </div>
+        </div>
+        <div class="columnincolumn black">
+          <div class="column6 black clickable1" onclick="changerest3()">
+            <h1>South African Apartheid</h1>
+          </div>
+          <div class="column6 black">
+          </div>
+        </div>
+      </div>
+      <div class="column2 black center-content">
+        <h2>Adrian's Mini Wiki</h2>
+      </div>
+    </div>
+
+    <div class="govern2">
+      <div class="columnshort orange">
+        <div class="column4 black">
+          <div class="govern3 red">
+            <div
+              class="columnincolumn white clickable2"
+              onclick="southAfrica1()"
+              id="change1"
+            >
+              <h1>Start and Reason</h1>
+            </div>
+            <div
+              class="columnincolumn white clickable2"
+              onclick="southAfrica3()"
+              id="change2"
+            >
+              <h1>Key Events</h1>
+            </div>
+          </div>
+          <div class="govern4 pink">
+            <div
+              class="columnincolumn white clickable2"
+              onclick="southAfrica2()"
+              id="change3"
+            >
+              <h1>Lasting Impacts</h1>
+            </div>
+            <div
+              class="columnincolumn white clickable2"
+              onclick="southAfricaNelson()"
+              id="change4"
+            >
+              <h1>Key People</h1>
+            </div>
+          </div>
+        </div>
+        <div class="column5 white center-content" id="box">
+          <img src="images/SouthAfrica armed.jpg" id="imageswap" />
+        </div>
+      </div>
+      <div class="column white" id="textchange">
+        <h1>information on related topic</h1>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      const text = document.getElementById("title");
+      text.style.color = "white";
+    </script>
+  </body>
+</html>
